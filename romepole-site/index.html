@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rome Pole Dance Studio · Pole Dance e discipline aeree a Roma San Paolo</title>
+<meta name="description" content="Pole dance, exotic, discipline aeree, flexibility e pilates a Roma San Paolo. Intro to Pole tutti i giorni, classi a numero chiuso. Prenota su WhatsApp.">
+<meta name="theme-color" content="#0E0E11">
+<meta property="og:title" content="Rome Pole Dance Studio">
+<meta property="og:description" content="Forza, eleganza e libertà di espressione. Nel cuore di Roma.">
+<meta property="og:image" content="assets/sala-rosa.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E0E11'/%3E%3Crect x='14.5' y='5' width='3' height='22' rx='1.5' fill='%23D896B4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#orari">Vai agli orari</a>
+<div class="pole" aria-hidden="true"><span class="pole-fill"></span><span class="pole-glow"></span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="Rome Pole Dance Studio" width="1170" height="336"></a>
+  <nav class="links" id="menu" aria-label="Principale">
+    <a href="#sedi">Le Sedi</a>
+    <a href="#discipline">Discipline</a>
+    <a href="#orari">Orari</a>
+    <a href="#faq">FAQ Principianti</a>
+  </nav>
+  <a class="btn btn-primary nav-cta" data-wa="info" href="#">Prenota su WhatsApp</a>
+  <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <picture class="hero-bg">
+      <source media="(max-width: 700px)" srcset="assets/sala-rosa-sm.jpg">
+      <img src="assets/sala-rosa.jpg" alt="La sala di San Paolo con i pali, gli specchi e le luci rosa">
+    </picture>
+    <div class="hero-inner wrap">
+      <h1>Forza, eleganza e <em>libertà di espressione.</em> Nel cuore di Roma.</h1>
+      <p class="lead">A San Paolo, con una seconda sede in arrivo. Corsi per ogni livello, da chi parte da zero alle atlete avanzate.</p>
+      <div class="actions">
+        <a class="btn btn-ghost" href="#orari">Scopri gli Orari</a>
+        <a class="btn btn-primary" data-wa="prova" href="#">Prenota la tua Prova</a>
+      </div>
+      <ul class="trust">
+        <li><b>★ 4,9</b> su Google · 53 recensioni</li>
+        <li><b>100%</b> positive su Facebook · 29</li>
+        <li>Classi a numero chiuso · <b>max 12 posti</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <aside class="next wrap" id="next" hidden>
+    <div><p class="eyebrow">Prossima lezione in programma</p><p class="next-title" id="next-title"></p><p class="muted" id="next-when"></p></div>
+    <a class="btn btn-primary" id="next-cta" target="_blank" rel="noopener" href="#">Prenota</a>
+  </aside>
+
+  <section class="proof wrap reveal">
+    <p><b>2° posto</b><span>tra le migliori scuole · I Premi della Pole Dance Italiana 2017</span></p>
+    <p><b>12,4 mila</b><span>follower su Instagram</span></p>
+    <p><b>9 Intro</b><span>to Pole a settimana: almeno una ogni giorno</span></p>
+    <p><b>90 minuti</b><span>di lezione (Pilates 60)</span></p>
+  </section>
+
+  <section class="section wrap" id="sedi">
+    <header class="head reveal"><p class="eyebrow">Le nostre sedi</p><h2>Bianco di giorno, <em>rosa di sera</em></h2></header>
+    <div class="venues">
+      <article class="card venue reveal">
+        <img class="venue-photo" src="assets/sala-giorno.jpg" alt="La sala di San Paolo di giorno, con il logo sulla parete bianca" loading="lazy">
+        <div class="venue-body">
+          <span class="badge">Aperta</span>
+          <h3>Sede San Paolo</h3>
+          <p class="muted">Viale Leonardo Da Vinci 301/303, 00145 Roma<br>WhatsApp +39 351 960 1891</p>
+          <div class="actions">
+            <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rome+Pole+Dance+Studio%2C+Viale+Leonardo+da+Vinci+301%2C+00145+Roma">Apri in Google Maps</a>
+            <a class="btn btn-primary" data-wa="sede" href="#">Scrivi a San Paolo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card soon reveal">
+        <div class="soon-pole" aria-hidden="true"></div>
+        <p class="eyebrow">Seconda sede</p>
+        <h3><em>Coming soon</em></h3>
+        <p class="muted">Stiamo preparando un nuovo spazio. Vuoi saperlo tra le prime persone?</p>
+        <a class="btn btn-ghost" data-wa="soon" href="#">Avvisami su WhatsApp</a>
+      </article>
+    </div>
+    <div class="tour reveal">
+      <h3>Fai un giro <em>in sala</em></h3>
+      <div class="player">
+        <video id="tour-video" controls playsinline preload="none" poster="assets/tour-poster.jpg" width="1280" height="960" aria-label="Tour video della sala di San Paolo">
+          <source src="assets/tour.mp4" type="video/mp4">
+          <a href="assets/tour.mp4">Guarda il tour della sala</a>
+        </video>
+        <button class="play" id="tour-play" type="button" aria-label="Avvia il tour della sala" hidden></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="discipline">
+    <header class="head reveal"><p class="eyebrow">Discipline &amp; corsi</p><h2>Il tuo percorso, <em>un giro alla volta</em></h2></header>
+    <div class="courses">
+      <details class="card course reveal" open>
+        <summary><img src="assets/classe.jpg" alt="Allieve durante il riscaldamento in sala" loading="lazy" style="object-position:50% 70%"><span class="badge">Principianti assoluti</span><h3>Intro to Pole</h3></summary>
+        <div class="course-body"><p>Pensato per chi non ha mai toccato un palo. Si parte dalle basi: presa, primi giri e condizionamento. Nessun prerequisito richiesto.</p><button class="link" data-filter="intro">Vedi gli orari →</button></div>
+      </details>
+      <details class="card course reveal">
+        <summary><img src="assets/sala-magenta.jpg" alt="I pali nella sala illuminata" loading="lazy"><span class="badge">Level 1 → 3</span><h3>Pole Level</h3></summary>
+        <div class="course-body"><p>Level 1, 1/2, 2 e 3, anche in classi combinate. Una progressione strutturata tra figure statiche, spin, inversioni e combo sempre più dinamiche.</p><button class="link" data-filter="pole">Vedi gli orari →</button></div>
+      </details>
+      <details class="card course reveal">
+        <summary><img src="assets/exotic.jpg" alt="Atleta al palo con scarpe exotic" loading="lazy" style="object-position:50% 55%"><span class="badge">Max 10 posti</span><h3>Exotic &amp; Pole Flow</h3></summary>
+        <div class="course-body"><p>Fluidità, musicalità, floorwork ed espressività nelle classi di choreography, in un gruppo ancora più raccolto.</p><button class="link" data-filter="flow">Vedi gli orari →</button></div>
+      </details>
+      <details class="card course reveal">
+        <summary><img src="assets/aerial.jpg" alt="Atleta sul cerchio aereo" loading="lazy" style="object-position:50% 35%"><span class="badge">Acrobatica sospesa</span><h3>Discipline Aeree</h3></summary>
+        <div class="course-body"><p>Aerial Hoop e Flying Pole (open level) e Aerial Chains il 2° e 4° sabato del mese. Forza, grazia e controllo, sospesi.</p><button class="link" data-filter="aerea">Vedi gli orari →</button></div>
+      </details>
+      <details class="card course reveal">
+        <summary><img src="assets/flex.jpg" alt="Allenamento a terra con attrezzi da pilates" loading="lazy"><span class="badge">Complementari</span><h3>Flexibility &amp; Pilates</h3></summary>
+        <div class="course-body"><p>Per sciogliere le tensioni, migliorare l'escursione articolare e aiutare a prevenire gli infortuni.</p><button class="link" data-filter="flex">Vedi gli orari →</button></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section wrap" id="quiz">
+    <div class="card quiz reveal">
+      <header class="head"><p class="eyebrow">30 secondi</p><h2>Trova il tuo <em>corso ideale</em></h2></header>
+      <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+      <div id="quiz-body" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="orari">
+    <header class="head reveal"><p class="eyebrow">Planning settimanale</p><h2>Scegli il giorno, <em>prenota il posto</em></h2></header>
+    <ul class="rules reveal">
+      <li><b>90 minuti</b><span>la durata delle lezioni, non i soliti 60. Il Pilates dura 60 minuti.</span></li>
+      <li><b>12 posti</b><span>classi a numero chiuso. Choreography: massimo 10.</span></li>
+      <li><b>8 ore</b><span>disdetta entro e non oltre 8 ore dall'inizio della lezione.</span></li>
+    </ul>
+    <div class="tabs" role="tablist" aria-label="Sede">
+      <button role="tab" id="tab-sp" aria-selected="true" aria-controls="panel-sp">San Paolo</button>
+      <button role="tab" id="tab-new" aria-selected="false" aria-controls="panel-new">Seconda sede · soon</button>
+    </div>
+    <div id="panel-sp" role="tabpanel" aria-labelledby="tab-sp">
+      <div class="chips" id="days" role="group" aria-label="Giorno"></div>
+      <div class="chips chips-type" id="types" role="group" aria-label="Tipologia"></div>
+      <p class="count muted" id="count" aria-live="polite"></p>
+      <div class="schedule" id="schedule"></div>
+      <p class="note muted">Il bottone «Prenota» prepara il messaggio con la prossima data utile. Il posto è confermato solo dalla risposta della segreteria. Festività e chiusure possono modificare il planning.</p>
+      <noscript><p>Per vedere gli orari attiva JavaScript, oppure scrivi al +39 351 960 1891.</p></noscript>
+    </div>
+    <div id="panel-new" role="tabpanel" aria-labelledby="tab-new" hidden>
+      <div class="card empty"><h3><em>Gli orari arriveranno presto</em></h3><p class="muted">La seconda sede deve ancora aprire.</p><a class="btn btn-primary" data-wa="soon" href="#">Avvisami su WhatsApp</a></div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <header class="head reveal"><p class="eyebrow">La tua prima lezione</p><h2>Tre passi, <em>nessuna ansia</em></h2></header>
+    <ol class="steps">
+      <li class="reveal"><h3>Scrivi</h3><p class="muted">Scegli la lezione e invia il messaggio già pronto. La segreteria ti conferma il posto.</p></li>
+      <li class="reveal"><h3>Prepara la borsa</h3><p class="muted">Pantaloncini corti e top sportivo. Niente creme o oli sulla pelle quel giorno.</p></li>
+      <li class="reveal"><h3>Entra in sala</h3><p class="muted">Piedi scalzi o calzini, si parte dalle basi. Nessuno si aspetta che tu sappia già fare qualcosa.</p></li>
+    </ol>
+  </section>
+
+  <section class="section wrap narrow" id="faq">
+    <header class="head reveal"><p class="eyebrow">FAQ principianti</p><h2>Miti <em>da sfatare</em></h2></header>
+    <div class="faq">
+      <details name="faq" class="reveal"><summary>Non ho forza nelle braccia, posso iniziare?</summary><p>Sì. La forza si costruisce gradualmente nei corsi Intro to Pole: è un risultato, non un requisito.</p></details>
+      <details name="faq" class="reveal"><summary>Non sono flessibile, è un problema?</summary><p>Assolutamente no. La flessibilità è una conseguenza dell'allenamento, e ci sono lezioni di Flexibility per accompagnarla.</p></details>
+      <details name="faq" class="reveal"><summary>Cosa devo indossare alla prima lezione?</summary><p>Pantaloncini corti, perché la pelle garantisce il grip sul palo, un top sportivo, calzini o piedi scalzi. Niente creme idratanti il giorno della lezione.</p></details>
+      <details name="faq" class="reveal"><summary>Come funziona la prenotazione?</summary><p>Si gestisce tutto direttamente su WhatsApp con la segreteria. Per disdire hai tempo fino a 8 ore prima dell'inizio della lezione.</p></details>
+    </div>
+  </section>
+
+  <section class="final wrap reveal">
+    <h2>Il primo giro <em>comincia da un messaggio.</em></h2>
+    <div class="actions"><a class="btn btn-primary" data-wa="prova" href="#">Prenota la tua Prova</a><button class="btn btn-ghost" id="share">Invita un'amica</button></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div><img src="assets/logo.png" alt="Rome Pole Dance Studio" width="1170" height="336" loading="lazy"></div>
+    <div><h4>San Paolo</h4><p>Viale Leonardo Da Vinci 301/303<br>00145 Roma<br><a data-wa="sede" href="#">+39 351 960 1891</a></p></div>
+    <div><h4>Email</h4><p><a href="mailto:romepoledancestudio@gmail.com">romepoledancestudio@gmail.com</a><br><a href="mailto:romepole2@gmail.com">romepole2@gmail.com</a></p></div>
+    <div><h4>Seguici</h4><p><a target="_blank" rel="noopener" href="https://www.instagram.com/romepoledancestudio/">Instagram @romepoledancestudio</a><br><a target="_blank" rel="noopener" href="https://www.facebook.com/romepoledancestudio/">Facebook</a></p></div>
+  </div>
+  <!-- DA COMPLETARE prima della pubblicazione: ragione sociale, partita IVA / codice fiscale, link alla privacy policy -->
+  <p class="wrap copy">© <span id="year">2026</span> Rome Pole Dance Studio · Recensioni e follower rilevati a dicembre 2026</p>
+</footer>
+
+<div class="dock">
+  <a class="btn btn-ghost" href="#orari">Orari</a>
+  <a class="btn btn-primary" data-wa="info" href="#">Prenota su WhatsApp</a>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
